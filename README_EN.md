@@ -11,6 +11,7 @@
 [![Unity](https://img.shields.io/badge/Unity-2022.3%20URP%202D-111827?style=for-the-badge&logo=unity)](https://unity.com/)
 [![Spine 2D](https://img.shields.io/badge/Spine-3.8%20Live%20Skins-f59e0b?style=for-the-badge)](http://esotericsoftware.com/)
 [![Languages](https://img.shields.io/badge/Lang-EN%20%7C%20中文%20%7C%20日本語-8b5cf6?style=for-the-badge)](#real-time-3-language-localization)
+[![License](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0-d97706?style=for-the-badge)](LICENSE)
 [![itch.io](https://img.shields.io/badge/itch.io-Play%20%2F%20Download-fa5c5c?style=for-the-badge&logo=itch.io)](https://chiyu1.itch.io/scarlet-sakura-musou)
 
 *Step into the boots of Yukine Hoshimi to shatter the Blood Moon across 3 Realms and 9 Chapters, master Hold-to-Parry guard breaks, mix & match 12 skills across 3 classes, forge fluctuating relics with 4 independent Jade Gem sockets, and capture & evolve Spirit Pets!*
@@ -120,7 +121,9 @@ Switch instantaneously between **English**, **简体中文**, and **日本語** 
 
 ---
 
-## 📝 AI Disclosure & License
+## 📝 AI Disclosure & Licensing (Non-Commercial Free · Commercial License Required)
 
 - **Generative AI Disclosure**: Select character/UI art assets, narrative/localization copy, and Unity C# scripting were created with generative AI assistance and iteratively curated, Spine-rigged, balanced, and tested by the developer.
-- Released under the [MIT License](LICENSE).
+- **Dual License**:
+  - **Non-Commercial Use**: Licensed under the **[PolyForm Noncommercial License 1.0.0](LICENSE)** — free for personal study, experimentation, and strictly non-commercial use with attribution preserved.
+  - **Commercial Use Restricted (Paid License Required)**: Commercial publishing, monetization (sales/ads/IAP), studio/client products, or reselling code/assets are **not permitted** under the free license. Please see **[COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md)** and contact `1012690263@qq.com` to obtain a paid commercial license.

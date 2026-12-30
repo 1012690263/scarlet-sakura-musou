@@ -11,6 +11,7 @@
 [![Unity](https://img.shields.io/badge/Unity-2022.3%20URP%202D-111827?style=for-the-badge&logo=unity)](https://unity.com/)
 [![Spine 2D](https://img.shields.io/badge/Spine-3.8%20Live%20Skins-f59e0b?style=for-the-badge)](http://esotericsoftware.com/)
 [![Languages](https://img.shields.io/badge/语言-中文%20%7C%20EN%20%7C%20日本語-8b5cf6?style=for-the-badge)](#三语实时热切换)
+[![License](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0-d97706?style=for-the-badge)](LICENSE)
 [![itch.io](https://img.shields.io/badge/itch.io-下载试玩-fa5c5c?style=for-the-badge&logo=itch.io)](https://chiyu1.itch.io/scarlet-sakura-musou)
 
 *化身星见·雪音，执樱刃横扫三大妖域九重关卡、无尽妖塔与九大妖王修罗场；掌控长按见切破防、三大转职流派 12 绝学混搭、四象妖玉独立镶嵌、波动词条神通锻造与二阶灵宠蜕变！*
@@ -179,7 +180,9 @@
 
 ---
 
-## 📝 透明说明与开源许可
+## 📝 透明说明与版权许可（非商用免费 · 商用须付费授权）
 
 - **AI 辅助创作声明**：本项目中的部分美术立绘/UI 贴图、文案与三语本地化、以及 Unity C# 脚本编写使用了生成式 AI 工具辅助完成，并经过人工筛选、Spine 骨骼绑定调试、数值重平衡与多轮 1080p 实机测试迭代。
-- 本仓库代码遵循 [MIT License](LICENSE) 开源协议。
+- **许可证协议（双重许可）**：
+  - **非商业用途**：本项目源码与资源遵循 **[PolyForm Noncommercial License 1.0.0](LICENSE)**，仅限个人学习、研究、体验与非商业用途免费使用，且须保留原始版权声明。
+  - **商业用途受限（需付费授权）**：**禁止**未经授权用于任何直接或间接的商业发行、广告/内购变现、外包交付、付费课程打包或素材/代码二次售卖。如需商业使用，请查阅 **[商业授权说明](COMMERCIAL_LICENSE.md)** 并联系作者（`1012690263@qq.com`）获取正式付费商业授权。
