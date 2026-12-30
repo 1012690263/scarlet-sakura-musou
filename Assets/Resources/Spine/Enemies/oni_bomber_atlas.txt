@@ -1,0 +1,83 @@
+
+oni_bomber.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+head
+  rotate: false
+  xy: 4, 4
+  size: 130, 152
+  orig: 130, 152
+  offset: 0, 0
+  index: -1
+torso
+  rotate: false
+  xy: 138, 4
+  size: 86, 148
+  orig: 86, 148
+  offset: 0, 0
+  index: -1
+weapon
+  rotate: false
+  xy: 228, 4
+  size: 116, 134
+  orig: 116, 134
+  offset: 0, 0
+  index: -1
+shin_front
+  rotate: false
+  xy: 348, 4
+  size: 69, 110
+  orig: 69, 110
+  offset: 0, 0
+  index: -1
+shin_back
+  rotate: false
+  xy: 421, 4
+  size: 69, 110
+  orig: 69, 110
+  offset: 0, 0
+  index: -1
+thigh_front
+  rotate: false
+  xy: 494, 4
+  size: 54, 100
+  orig: 54, 100
+  offset: 0, 0
+  index: -1
+thigh_back
+  rotate: false
+  xy: 552, 4
+  size: 54, 100
+  orig: 54, 100
+  offset: 0, 0
+  index: -1
+arm_lower_front
+  rotate: false
+  xy: 610, 4
+  size: 47, 96
+  orig: 47, 96
+  offset: 0, 0
+  index: -1
+arm_lower_back
+  rotate: false
+  xy: 661, 4
+  size: 47, 96
+  orig: 47, 96
+  offset: 0, 0
+  index: -1
+arm_upper_front
+  rotate: false
+  xy: 712, 4
+  size: 45, 93
+  orig: 45, 93
+  offset: 0, 0
+  index: -1
+arm_upper_back
+  rotate: false
+  xy: 761, 4
+  size: 45, 93
+  orig: 45, 93
+  offset: 0, 0
+  index: -1

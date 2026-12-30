@@ -1,0 +1,41 @@
+
+pet_fox_s1.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 6, 6
+  size: 211, 337
+  orig: 211, 337
+  offset: 0, 0
+  index: -1
+tail_l
+  rotate: false
+  xy: 223, 6
+  size: 159, 241
+  orig: 159, 241
+  offset: 0, 0
+  index: -1
+wisp_l
+  rotate: false
+  xy: 388, 6
+  size: 126, 234
+  orig: 126, 234
+  offset: 0, 0
+  index: -1
+wisp_r
+  rotate: false
+  xy: 520, 6
+  size: 40, 133
+  orig: 40, 133
+  offset: 0, 0
+  index: -1
+tail_r
+  rotate: false
+  xy: 566, 6
+  size: 103, 132
+  orig: 103, 132
+  offset: 0, 0
+  index: -1

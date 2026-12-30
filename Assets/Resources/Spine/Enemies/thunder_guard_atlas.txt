@@ -1,0 +1,83 @@
+
+thunder_guard.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+torso
+  rotate: false
+  xy: 6, 6
+  size: 127, 174
+  orig: 127, 174
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 139, 6
+  size: 115, 162
+  orig: 115, 162
+  offset: 0, 0
+  index: -1
+shin_front
+  rotate: false
+  xy: 260, 6
+  size: 95, 138
+  orig: 95, 138
+  offset: 0, 0
+  index: -1
+shin_back
+  rotate: false
+  xy: 361, 6
+  size: 95, 138
+  orig: 95, 138
+  offset: 0, 0
+  index: -1
+thigh_front
+  rotate: false
+  xy: 462, 6
+  size: 78, 128
+  orig: 78, 128
+  offset: 0, 0
+  index: -1
+thigh_back
+  rotate: false
+  xy: 546, 6
+  size: 78, 128
+  orig: 78, 128
+  offset: 0, 0
+  index: -1
+arm_lower_front
+  rotate: false
+  xy: 630, 6
+  size: 60, 112
+  orig: 60, 112
+  offset: 0, 0
+  index: -1
+arm_lower_back
+  rotate: false
+  xy: 696, 6
+  size: 60, 112
+  orig: 60, 112
+  offset: 0, 0
+  index: -1
+weapon
+  rotate: false
+  xy: 6, 186
+  size: 318, 103
+  orig: 318, 103
+  offset: 0, 0
+  index: -1
+arm_upper_front
+  rotate: false
+  xy: 330, 186
+  size: 69, 102
+  orig: 69, 102
+  offset: 0, 0
+  index: -1
+arm_upper_back
+  rotate: false
+  xy: 405, 186
+  size: 69, 102
+  orig: 69, 102
+  offset: 0, 0
+  index: -1

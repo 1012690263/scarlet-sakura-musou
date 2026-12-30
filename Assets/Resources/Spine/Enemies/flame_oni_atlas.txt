@@ -1,0 +1,83 @@
+
+flame_oni.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+torso
+  rotate: false
+  xy: 6, 6
+  size: 130, 182
+  orig: 130, 182
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 142, 6
+  size: 135, 166
+  orig: 135, 166
+  offset: 0, 0
+  index: -1
+shin_front
+  rotate: false
+  xy: 283, 6
+  size: 92, 136
+  orig: 92, 136
+  offset: 0, 0
+  index: -1
+shin_back
+  rotate: false
+  xy: 381, 6
+  size: 92, 136
+  orig: 92, 136
+  offset: 0, 0
+  index: -1
+thigh_front
+  rotate: false
+  xy: 479, 6
+  size: 73, 126
+  orig: 73, 126
+  offset: 0, 0
+  index: -1
+thigh_back
+  rotate: false
+  xy: 558, 6
+  size: 73, 126
+  orig: 73, 126
+  offset: 0, 0
+  index: -1
+arm_lower_front
+  rotate: false
+  xy: 637, 6
+  size: 67, 122
+  orig: 67, 122
+  offset: 0, 0
+  index: -1
+arm_lower_back
+  rotate: false
+  xy: 710, 6
+  size: 67, 122
+  orig: 67, 122
+  offset: 0, 0
+  index: -1
+arm_upper_front
+  rotate: false
+  xy: 783, 6
+  size: 62, 111
+  orig: 62, 111
+  offset: 0, 0
+  index: -1
+arm_upper_back
+  rotate: false
+  xy: 851, 6
+  size: 62, 111
+  orig: 62, 111
+  offset: 0, 0
+  index: -1
+weapon
+  rotate: false
+  xy: 6, 194
+  size: 278, 88
+  orig: 278, 88
+  offset: 0, 0
+  index: -1

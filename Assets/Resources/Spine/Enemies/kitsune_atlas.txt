@@ -1,0 +1,55 @@
+
+kitsune.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+torso
+  rotate: false
+  xy: 4, 4
+  size: 199, 264
+  orig: 199, 264
+  offset: 0, 0
+  index: -1
+arm_front
+  rotate: false
+  xy: 207, 4
+  size: 94, 178
+  orig: 94, 178
+  offset: 0, 0
+  index: -1
+arm_back
+  rotate: false
+  xy: 305, 4
+  size: 94, 178
+  orig: 94, 178
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 403, 4
+  size: 126, 162
+  orig: 126, 162
+  offset: 0, 0
+  index: -1
+tail_main
+  rotate: false
+  xy: 533, 4
+  size: 212, 144
+  orig: 212, 144
+  offset: 0, 0
+  index: -1
+tail_back
+  rotate: false
+  xy: 749, 4
+  size: 196, 133
+  orig: 196, 133
+  offset: 0, 0
+  index: -1
+weapon
+  rotate: false
+  xy: 4, 272
+  size: 268, 82
+  orig: 268, 82
+  offset: 0, 0
+  index: -1

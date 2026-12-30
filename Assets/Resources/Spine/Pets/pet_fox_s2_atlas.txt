@@ -1,0 +1,41 @@
+
+pet_fox_s2.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+halo
+  rotate: false
+  xy: 6, 6
+  size: 318, 320
+  orig: 318, 320
+  offset: 0, 0
+  index: -1
+tail_main
+  rotate: false
+  xy: 330, 6
+  size: 216, 224
+  orig: 216, 224
+  offset: 0, 0
+  index: -1
+tail_back
+  rotate: false
+  xy: 552, 6
+  size: 199, 206
+  orig: 199, 206
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 6, 332
+  size: 268, 203
+  orig: 268, 203
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 280, 332
+  size: 132, 192
+  orig: 132, 192
+  offset: 0, 0
+  index: -1

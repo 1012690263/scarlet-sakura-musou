@@ -1,0 +1,97 @@
+
+boss_tengu.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+wing_back
+  rotate: false
+  xy: 4, 4
+  size: 262, 289
+  orig: 262, 289
+  offset: 0, 0
+  index: -1
+wing_front
+  rotate: false
+  xy: 270, 4
+  size: 272, 281
+  orig: 272, 281
+  offset: 0, 0
+  index: -1
+torso
+  rotate: false
+  xy: 546, 4
+  size: 175, 162
+  orig: 175, 162
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 725, 4
+  size: 142, 152
+  orig: 142, 152
+  offset: 0, 0
+  index: -1
+thigh_back
+  rotate: false
+  xy: 871, 4
+  size: 106, 147
+  orig: 106, 147
+  offset: 0, 0
+  index: -1
+thigh_front
+  rotate: false
+  xy: 4, 297
+  size: 87, 145
+  orig: 87, 145
+  offset: 0, 0
+  index: -1
+weapon
+  rotate: false
+  xy: 95, 297
+  size: 220, 143
+  orig: 220, 143
+  offset: 0, 0
+  index: -1
+shin_front
+  rotate: false
+  xy: 319, 297
+  size: 73, 127
+  orig: 73, 127
+  offset: 0, 0
+  index: -1
+shin_back
+  rotate: false
+  xy: 396, 297
+  size: 93, 127
+  orig: 93, 127
+  offset: 0, 0
+  index: -1
+arm_upper_front
+  rotate: false
+  xy: 493, 297
+  size: 78, 113
+  orig: 78, 113
+  offset: 0, 0
+  index: -1
+arm_upper_back
+  rotate: false
+  xy: 575, 297
+  size: 78, 113
+  orig: 78, 113
+  offset: 0, 0
+  index: -1
+arm_lower_front
+  rotate: false
+  xy: 657, 297
+  size: 150, 101
+  orig: 150, 101
+  offset: 0, 0
+  index: -1
+arm_lower_back
+  rotate: false
+  xy: 811, 297
+  size: 150, 101
+  orig: 150, 101
+  offset: 0, 0
+  index: -1

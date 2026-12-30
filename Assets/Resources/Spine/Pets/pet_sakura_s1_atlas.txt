@@ -1,0 +1,48 @@
+
+pet_sakura_s1.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 6, 6
+  size: 176, 308
+  orig: 176, 308
+  offset: 0, 0
+  index: -1
+petals_r
+  rotate: false
+  xy: 188, 6
+  size: 74, 258
+  orig: 74, 258
+  offset: 0, 0
+  index: -1
+petals_l
+  rotate: false
+  xy: 268, 6
+  size: 62, 227
+  orig: 62, 227
+  offset: 0, 0
+  index: -1
+wing_l
+  rotate: false
+  xy: 336, 6
+  size: 115, 182
+  orig: 115, 182
+  offset: 0, 0
+  index: -1
+wing_r
+  rotate: false
+  xy: 457, 6
+  size: 114, 182
+  orig: 114, 182
+  offset: 0, 0
+  index: -1
+halo
+  rotate: false
+  xy: 577, 6
+  size: 88, 34
+  orig: 88, 34
+  offset: 0, 0
+  index: -1

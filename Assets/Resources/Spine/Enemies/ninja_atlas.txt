@@ -1,0 +1,83 @@
+
+ninja.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+torso
+  rotate: false
+  xy: 4, 4
+  size: 103, 156
+  orig: 103, 156
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 111, 4
+  size: 154, 146
+  orig: 154, 146
+  offset: 0, 0
+  index: -1
+shin_front
+  rotate: false
+  xy: 269, 4
+  size: 87, 135
+  orig: 87, 135
+  offset: 0, 0
+  index: -1
+shin_back
+  rotate: false
+  xy: 360, 4
+  size: 87, 135
+  orig: 87, 135
+  offset: 0, 0
+  index: -1
+thigh_front
+  rotate: false
+  xy: 451, 4
+  size: 71, 125
+  orig: 71, 125
+  offset: 0, 0
+  index: -1
+thigh_back
+  rotate: false
+  xy: 526, 4
+  size: 71, 125
+  orig: 71, 125
+  offset: 0, 0
+  index: -1
+arm_lower_front
+  rotate: false
+  xy: 601, 4
+  size: 60, 107
+  orig: 60, 107
+  offset: 0, 0
+  index: -1
+arm_lower_back
+  rotate: false
+  xy: 665, 4
+  size: 60, 107
+  orig: 60, 107
+  offset: 0, 0
+  index: -1
+arm_upper_front
+  rotate: false
+  xy: 729, 4
+  size: 58, 100
+  orig: 58, 100
+  offset: 0, 0
+  index: -1
+arm_upper_back
+  rotate: false
+  xy: 791, 4
+  size: 58, 100
+  orig: 58, 100
+  offset: 0, 0
+  index: -1
+weapon
+  rotate: false
+  xy: 4, 164
+  size: 248, 54
+  orig: 248, 54
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,41 @@
+
+pet_thunder_s1.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 6, 6
+  size: 289, 336
+  orig: 289, 336
+  offset: 0, 0
+  index: -1
+wing_l
+  rotate: false
+  xy: 301, 6
+  size: 132, 198
+  orig: 132, 198
+  offset: 0, 0
+  index: -1
+wing_r
+  rotate: false
+  xy: 439, 6
+  size: 159, 198
+  orig: 159, 198
+  offset: 0, 0
+  index: -1
+sparks_r
+  rotate: false
+  xy: 604, 6
+  size: 64, 92
+  orig: 64, 92
+  offset: 0, 0
+  index: -1
+sparks_l
+  rotate: false
+  xy: 674, 6
+  size: 54, 50
+  orig: 54, 50
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,90 @@
+
+samurai.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cloak
+  rotate: false
+  xy: 4, 4
+  size: 238, 216
+  orig: 238, 216
+  offset: 0, 0
+  index: -1
+torso
+  rotate: false
+  xy: 246, 4
+  size: 102, 166
+  orig: 102, 166
+  offset: 0, 0
+  index: -1
+shin_front
+  rotate: false
+  xy: 352, 4
+  size: 81, 150
+  orig: 81, 150
+  offset: 0, 0
+  index: -1
+shin_back
+  rotate: false
+  xy: 437, 4
+  size: 104, 150
+  orig: 104, 150
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 545, 4
+  size: 211, 146
+  orig: 211, 146
+  offset: 0, 0
+  index: -1
+thigh_front
+  rotate: false
+  xy: 760, 4
+  size: 85, 131
+  orig: 85, 131
+  offset: 0, 0
+  index: -1
+thigh_back
+  rotate: false
+  xy: 849, 4
+  size: 86, 130
+  orig: 86, 130
+  offset: 0, 0
+  index: -1
+arm_lower_back
+  rotate: false
+  xy: 939, 4
+  size: 61, 129
+  orig: 61, 129
+  offset: 0, 0
+  index: -1
+arm_lower_front
+  rotate: false
+  xy: 4, 224
+  size: 63, 123
+  orig: 63, 123
+  offset: 0, 0
+  index: -1
+arm_upper_front
+  rotate: false
+  xy: 71, 224
+  size: 72, 105
+  orig: 72, 105
+  offset: 0, 0
+  index: -1
+arm_upper_back
+  rotate: false
+  xy: 147, 224
+  size: 62, 101
+  orig: 62, 101
+  offset: 0, 0
+  index: -1
+weapon
+  rotate: false
+  xy: 213, 224
+  size: 292, 58
+  orig: 292, 58
+  offset: 0, 0
+  index: -1

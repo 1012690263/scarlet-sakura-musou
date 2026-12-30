@@ -1,0 +1,97 @@
+
+boss_ronin.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cloak
+  rotate: false
+  xy: 4, 4
+  size: 298, 238
+  orig: 298, 238
+  offset: 0, 0
+  index: -1
+scabbard
+  rotate: false
+  xy: 306, 4
+  size: 75, 192
+  orig: 75, 192
+  offset: 0, 0
+  index: -1
+torso
+  rotate: false
+  xy: 385, 4
+  size: 121, 172
+  orig: 121, 172
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 510, 4
+  size: 177, 158
+  orig: 177, 158
+  offset: 0, 0
+  index: -1
+shin_front
+  rotate: false
+  xy: 691, 4
+  size: 84, 150
+  orig: 84, 150
+  offset: 0, 0
+  index: -1
+shin_back
+  rotate: false
+  xy: 779, 4
+  size: 94, 150
+  orig: 94, 150
+  offset: 0, 0
+  index: -1
+thigh_back
+  rotate: false
+  xy: 877, 4
+  size: 88, 134
+  orig: 88, 134
+  offset: 0, 0
+  index: -1
+thigh_front
+  rotate: false
+  xy: 4, 246
+  size: 90, 131
+  orig: 90, 131
+  offset: 0, 0
+  index: -1
+arm_lower_front
+  rotate: false
+  xy: 98, 246
+  size: 64, 121
+  orig: 64, 121
+  offset: 0, 0
+  index: -1
+arm_lower_back
+  rotate: false
+  xy: 166, 246
+  size: 50, 121
+  orig: 50, 121
+  offset: 0, 0
+  index: -1
+arm_upper_front
+  rotate: false
+  xy: 220, 246
+  size: 76, 114
+  orig: 76, 114
+  offset: 0, 0
+  index: -1
+arm_upper_back
+  rotate: false
+  xy: 300, 246
+  size: 59, 108
+  orig: 59, 108
+  offset: 0, 0
+  index: -1
+weapon
+  rotate: false
+  xy: 363, 246
+  size: 345, 102
+  orig: 345, 102
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,62 @@
+
+demon_emperor.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+halo
+  rotate: false
+  xy: 6, 6
+  size: 304, 312
+  orig: 304, 312
+  offset: 0, 0
+  index: -1
+torso
+  rotate: false
+  xy: 316, 6
+  size: 180, 294
+  orig: 180, 294
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 502, 6
+  size: 152, 174
+  orig: 152, 174
+  offset: 0, 0
+  index: -1
+arm_lower_front
+  rotate: false
+  xy: 660, 6
+  size: 97, 142
+  orig: 97, 142
+  offset: 0, 0
+  index: -1
+arm_lower_back
+  rotate: false
+  xy: 763, 6
+  size: 97, 142
+  orig: 97, 142
+  offset: 0, 0
+  index: -1
+arm_upper_front
+  rotate: false
+  xy: 866, 6
+  size: 85, 128
+  orig: 85, 128
+  offset: 0, 0
+  index: -1
+arm_upper_back
+  rotate: false
+  xy: 6, 324
+  size: 85, 128
+  orig: 85, 128
+  offset: 0, 0
+  index: -1
+weapon
+  rotate: false
+  xy: 97, 324
+  size: 362, 86
+  orig: 362, 86
+  offset: 0, 0
+  index: -1
